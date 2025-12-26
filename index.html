@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>محمد الأسعد - مطور ويب احترافي</title>
+    <meta name="description" content="محمد الأسعد - مطور ويب احترافي ومصمم واجهات مستخدم. طالب هندسة معلوماتية متخصص في تطوير المواقع الحديثة والتطبيقات التفاعلية.">
+    <meta name="keywords" content="مطور ويب, تصميم مواقع, برمجة, HTML, CSS, JavaScript, محمد الأسعد">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="loading-text">محمد الأسعد</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav-logo">
+                <span class="logo-text">محمد الأسعد</span>
+                <span class="logo-subtitle">مطور ويب</span>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">حولي</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portfolio" class="nav-link">المحفظة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">المهارات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">تواصل معي</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-container container">
+                <div class="hero-content" data-aos="fade-up">
+                    <div class="hero-subtitle">مرحباً، أنا</div>
+                    <h1 class="hero-title">
+                        <span class="hero-name">محمد الأسعد</span>
+                        <span class="hero-profession">مطور ويب احترافي</span>
+                    </h1>
+                    <p class="hero-description">
+                        طالب هندسة معلوماتية متخصص في تطوير المواقع الحديثة وتصميم واجهات المستخدم التفاعلية. 
+                        أقوم بتحويل الأفكار إلى تجارب رقمية مميزة باستخدام أحدث التقنيات.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">
+                            <i class="fas fa-briefcase"></i>
+                            عرض أعمالي
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i>
+                            تواصل معي
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                    <div class="hero-img-wrapper">
+                        <img src="p1.png" alt="مساحة عمل المطور" class="hero-img">
+                        <div class="hero-img-overlay"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="hero-social" data-aos="fade-right" data-aos-delay="400">
+                <a href="https://github.com/mohamedAlas3d" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="/cdn-cgi/l/email-protection#44292b2c2529212073252825377720042329252d286a272b29" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://wa.me/963944230485" target="_blank" class="social-link">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+
+            <!-- Scroll Down -->
+            <div class="scroll-down" data-aos="fade-up" data-aos-delay="600">
+                <a href="#about" class="scroll-link">
+                    <i class="fas fa-mouse"></i>
+                    <span>تمرير للأسفل</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">تعرف عليّ</span>
+                    <h2 class="section-title">حولي</h2>
+                </div>
+
+                <div class="about-container">
+                    <div class="about-content" data-aos="fade-right">
+                        <h3 class="about-title">مطور ويب شغوف بالتكنولوجيا</h3>
+                        <p class="about-description">
+                            أنا محمد الأسعد، طالب هندسة معلوماتية ومطور ويب احترافي. أتمتع بخبرة واسعة في تطوير المواقع 
+                            والتطبيقات الحديثة باستخدام أحدث التقنيات والأدوات. أؤمن بأن التصميم الجيد والكود النظيف 
+                            هما مفتاح النجاح في عالم التطوير.
+                        </p>
+                        <p class="about-description">
+                            أسعى دائماً لتعلم التقنيات الجديدة ومواكبة التطورات في مجال تطوير الويب. هدفي هو 
+                            إنشاء تجارب رقمية مميزة تجمع بين الجمال والوظيفية والأداء العالي.
+                        </p>
+                        
+                        <div class="about-info">
+                            <div class="info-item">
+                                <i class="fas fa-user"></i>
+                                <span>الاسم: محمد الأسعد</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>التخصص: هندسة معلوماتية</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>الإيميل: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="89e4e6e1e8e4ecedbee8e5e8fabaedc9eee4e8e0e5a7eae6e4">[email&#160;protected]</a></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>الهاتف: +963 944 230 485</span>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-download"></i>
+                            تواصل معي
+                        </a>
+                    </div>
+
+                    <div class="about-stats" data-aos="fade-left" data-aos-delay="200">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="6">0</div>
+                            <div class="stat-label">مشاريع مكتملة</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="3">0</div>
+                            <div class="stat-label">سنوات خبرة</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">عملاء سعداء</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="24">0</div>
+                            <div class="stat-label">ساعة دعم</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="portfolio-bg">
+                <img src="https://mgx-backend-cdn.metadl.com/generate/images/537523/2025-12-26/529c084e-f40b-47fb-9ff2-2b511be0ecb1.png" alt="خلفية المحفظة" class="portfolio-bg-img">
+            </div>
+            
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">أعمالي</span>
+                    <h2 class="section-title">معرض المشاريع</h2>
+                    <p class="section-description">
+                        مجموعة من أفضل المشاريع التي قمت بتطويرها وتصميمها باستخدام أحدث التقنيات
+                    </p>
+                </div>
+
+                <div class="portfolio-container">
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Al Waled Company" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="https://www.alwaledcompany.com/" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Al Waled Company</h3>
+                                <p class="portfolio-description">موقع شركة الوليد - موقع تجاري احترافي مع تصميم عصري وواجهة مستخدم متجاوبة</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Sama Real Estate" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="http://sama-re.com" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Sama Real Estate</h3>
+                                <p class="portfolio-description">موقع سما العقارية - منصة عقارية متكاملة مع نظام بحث متقدم وعرض العقارات</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">PHP</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">Bootstrap</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Yos World Blog" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="https://yosworldd.blogspot.com/" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Yos World Blog</h3>
+                                <p class="portfolio-description">مدونة عالم يوس - مدونة شخصية مع تصميم جذاب ونظام إدارة محتوى سهل الاستخدام</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">Blogger</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Riyadh Press" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="https://riyadpress.com" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Riyadh Press</h3>
+                                <p class="portfolio-description">صحيفة الرياض - موقع إخباري متكامل مع نظام إدارة الأخبار والمقالات</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">WordPress</span>
+                                    <span class="tech-tag">PHP</span>
+                                    <span class="tech-tag">MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Al Waleed Export Import" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="https://alwaleedexim.com" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Al Waleed Export Import</h3>
+                                <p class="portfolio-description">شركة الوليد للاستيراد والتصدير - موقع تجاري متخصص في عرض الخدمات والمنتجات</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">jQuery</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="portfolio-card">
+                            <div class="portfolio-image">
+                                <img src="p3.png" alt="Dar Mirad" class="portfolio-img">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-actions">
+                                        <a href="https://darmirad.com" target="_blank" class="portfolio-link">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3 class="portfolio-title">Dar Mirad</h3>
+                                <p class="portfolio-description">دار ميراد - موقع مؤسسي احترافي مع تصميم أنيق وتجربة مستخدم متميزة</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Node.js</span>
+                                    <span class="tech-tag">MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="skills-bg">
+                <img src="https://mgx-backend-cdn.metadl.com/generate/images/537523/2025-12-26/78b5ae47-f37b-4b71-b34a-c8943d0fa099.png" alt="خلفية المهارات" class="skills-bg-img">
+            </div>
+            
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">قدراتي</span>
+                    <h2 class="section-title">المهارات التقنية</h2>
+                    <p class="section-description">
+                        مجموعة شاملة من المهارات التقنية في تطوير الويب وتصميم واجهات المستخدم
+                    </p>
+                </div>
+
+                <div class="skills-container">
+                    <div class="skills-content">
+                        <div class="skills-group" data-aos="fade-right">
+                            <h3 class="skills-title">تطوير الواجهة الأمامية</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">HTML5</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">CSS3 / SCSS</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">JavaScript</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">React.js</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skills-group" data-aos="fade-left" data-aos-delay="200">
+                            <h3 class="skills-title">تطوير الواجهة الخلفية</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Node.js</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="75%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">PHP</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">MySQL</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">MongoDB</span>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-icons" data-aos="fade-up" data-aos-delay="400">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                            <span>Database</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="contact-bg">
+                <img src="p4.png" alt="خلفية التواصل" class="contact-bg-img">
+            </div>
+            
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">تواصل معي</span>
+                    <h2 class="section-title">لنعمل معاً</h2>
+                    <p class="section-description">
+                        هل لديك مشروع في ذهنك؟ أو تريد مناقشة فكرة جديدة؟ لا تتردد في التواصل معي
+                    </p>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-info" data-aos="fade-right">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>البريد الإلكتروني</h4>
+                                <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="523f3d3a333f373665333e3321613612353f333b3e7c313d3f">[email&#160;protected]</a></span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>واتساب</h4>
+                                <span>+963 944 230 485</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>GitHub</h4>
+                                <span>github.com/mohamedAlas3d</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>LinkedIn</h4>
+                                <span>linkedin.com/in/mohamed-alas3d</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="https://github.com/mohamedAlas3d" target="_blank" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="/cdn-cgi/l/email-protection#94f9fbfcf5f9f1f0a3f5f8f5e7a7f0d4f3f9f5fdf8baf7fbf9" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://wa.me/963944230485" target="_blank" class="social-link">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" target="_blank" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" data-aos="fade-left" data-aos-delay="200">
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-text">محمد الأسعد</span>
+                        <span class="logo-subtitle">مطور ويب احترافي</span>
+                    </div>
+                    <p class="footer-description">
+                        أقوم بتحويل الأفكار إلى تجارب رقمية مميزة باستخدام أحدث التقنيات في تطوير الويب.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">حولي</a></li>
+                        <li><a href="#portfolio">المحفظة</a></li>
+                        <li><a href="#skills">المهارات</a></li>
+                        <li><a href="#contact">تواصل معي</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>معلومات التواصل</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d9b4b6b1b8b4bcbdeeb8b5b8aaeabd99beb4b8b0b5f7bab6b4">[email&#160;protected]</a></span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+963 944 230 485</span>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <h4>تابعني</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/mohamedAlas3d" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="/cdn-cgi/l/email-protection#600d0f08010d050457010c0113530420070d01090c4e030f0d" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://wa.me/963944230485" target="_blank" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 محمد الأسعد. جميع الحقوق محفوظة.</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
